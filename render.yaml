@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: dazhong-qiutan
+    env: docker
+    plan: free
+    autoDeploy: true
